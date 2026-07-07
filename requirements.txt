@@ -1,0 +1,5 @@
+openpyxl
+xlrd==1.2.0
+reportlab
+PyQt6
+xlwt
